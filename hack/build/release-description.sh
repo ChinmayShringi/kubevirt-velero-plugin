@@ -35,7 +35,7 @@ The source code and selected binaries are available for download at:
 <$RELURL>.
 
 Pre-built kubevirt-velero-plugin container is published on Quay.io and can be viewed at:
-<https://quay.io/repository/kubevirt/kubevirt-velero-plugin/>
+<https://quay.io/repository/kubevirt/kubevirt-velero-plugin>
 EOF
 }
 
